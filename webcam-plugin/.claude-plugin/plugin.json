@@ -1,0 +1,15 @@
+{
+  "name": "webcam-capture",
+  "description": "Webcam capture plugin for Claude Code - grab photos from your camera",
+  "version": "1.0.0",
+  "author": {
+    "name": "epatel"
+  },
+  "license": "MIT",
+  "keywords": [
+    "webcam",
+    "camera",
+    "capture",
+    "photo"
+  ]
+}
