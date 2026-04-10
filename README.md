@@ -36,6 +36,32 @@ python3 webcam-plugin/scripts/capture.py [output_path] [warmup_frames] [camera_i
 - **Camera not found** — Make sure no other app is using the camera
 - **Wrong camera** — Try a different `camera_index` if you have multiple cameras
 
+### macos-screenshot
+
+Capture screenshots on macOS directly from Claude Code. No extra dependencies — uses the built-in `screencapture` command.
+
+**Usage:**
+
+Ask Claude to "take a screenshot", "capture the screen", or "what's on my screen" — the skill triggers automatically.
+
+You can also run the script directly:
+
+```bash
+python3 macos-screenshot-plugin/scripts/screenshot.py [output_path] [mode] [display]
+```
+
+| Argument | Default | Description |
+|----------|---------|-------------|
+| `output_path` | `/tmp/screenshot.jpg` | Where to save the screenshot |
+| `mode` | `full` | `full`, `window` (interactive pick), or `region` (interactive select) |
+| `display` | main | Display number for multi-monitor setups |
+
+**Troubleshooting:**
+
+- **Permission denied** — Grant Screen Recording permission in System Settings > Privacy & Security
+- **Black screenshot** — Some apps with DRM block screen capture
+- **Wrong display** — Use display number (1, 2, ...) to target a specific monitor
+
 ## Plugin Structure
 
 Each plugin follows the Claude Code plugin convention:
@@ -51,4 +77,4 @@ Each plugin follows the Claude Code plugin convention:
 
 - macOS
 - Python 3
-- opencv-python
+- opencv-python (webcam-capture only)

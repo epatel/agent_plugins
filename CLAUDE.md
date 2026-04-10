@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-A collection of Claude Code plugins. Currently contains **webcam-plugin**, which captures photos from a macOS webcam using Python and OpenCV.
+A collection of Claude Code plugins for macOS.
 
 ## Architecture
 
@@ -24,9 +24,9 @@ Each plugin follows the Claude Code plugin structure:
 - **Dependency**: `opencv-python` (`pip install opencv-python`)
 - **Platform**: macOS only (uses AVFoundation camera backend)
 
-## Running the Capture Script
+## macos-screenshot-plugin
 
-```bash
-python3 webcam-plugin/scripts/capture.py [output_path] [warmup_frames] [camera_index]
-# Defaults: /tmp/webcam_photo.jpg, 10 warmup frames, camera index 0
-```
+- **scripts/screenshot.py** — Wraps macOS `screencapture`. Accepts CLI args: `output_path`, `mode` (full/window/region), `display`. Returns JSON with path/size or error.
+- **skills/screenshot/SKILL.md** — Skill trigger definition and usage instructions.
+- **Dependencies**: None (uses built-in `screencapture`)
+- **Platform**: macOS only

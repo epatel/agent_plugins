@@ -1,0 +1,15 @@
+{
+  "name": "macos-screenshot",
+  "description": "Screenshot capture plugin for Claude Code on macOS",
+  "version": "1.0.0",
+  "author": {
+    "name": "epatel"
+  },
+  "license": "MIT",
+  "keywords": [
+    "screenshot",
+    "screen",
+    "capture",
+    "macos"
+  ]
+}
